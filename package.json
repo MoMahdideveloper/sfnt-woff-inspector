@@ -1,0 +1,26 @@
+{
+  "name": "sfnt-woff-inspector",
+  "version": "1.0.0",
+  "description": "Zero-dependency OpenType SFNT (TTF/OTF), WOFF 1.0, and WOFF2 binary header & 0xB1B0AFBA checksum inspector.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/sfnt.test.mjs"
+  },
+  "keywords": [
+    "woff",
+    "woff2",
+    "ttf",
+    "otf",
+    "opentype",
+    "sfnt",
+    "webfonts",
+    "epub"
+  ],
+  "homepage": "https://wofftottf.com/",
+  "license": "MIT",
+  "author": "MoMahdideveloper"
+}
